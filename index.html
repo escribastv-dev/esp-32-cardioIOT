@@ -3,7 +3,7 @@
 
 <head>
   <meta charset="UTF-8" />
-  <title>Cardio_IoT Didáctica</title>
+  <title>Cardio_IoT ACTUALIZADO</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <style>
@@ -65,7 +65,7 @@
 
 <body>
 
-  <h1>Cardio_IoT Didáctica</h1>
+  <h1>Cardio_IoT ACTUALIZADO</h1>
   <h3>Modelo del Dr. Edgar Armando Urrego Ph.D.</h3>
 
   <!-- <div id="loading">
@@ -186,12 +186,13 @@
         // Escuchar cambios Firebase
         relayRef.on("value", (snapshot) => {
 
-          const state = snapshot.val() || false;
+          // Lógica invertida: en el modelo, false = encendido
+          const state = !snapshot.val();
 
           console.log(relay, state);
 
-          // TRUE = ON
-          // FALSE = OFF
+          // En Firebase: FALSE = ON
+          // En Firebase: TRUE  = OFF
 
           statusText.innerText =
             state ? "ON" : "OFF";
@@ -247,7 +248,7 @@
           const updates = {};
 
           relays.forEach(relay => {
-            updates[relay] = false;
+            updates[relay] = true; // true = apagado
           });
 
           await db.ref().update(updates);

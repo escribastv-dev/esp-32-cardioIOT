@@ -66,7 +66,7 @@
 
 <body>
 
-  <h1>Cardio_IoT ACTUALIZADO</h1>
+  <h1>Cardio_IoT Académico</h1>
   <h3>Modelo del Dr. Edgar Armando Urrego Ph.D.</h3>
 
   <!-- <div id="loading">

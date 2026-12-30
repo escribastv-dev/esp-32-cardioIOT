@@ -4,7 +4,7 @@
 
 <head>
   <meta charset="UTF-8" />
-  <title>Cardio_IoT ACTUALIZADO</title>
+  <title>Cardio_IoT </title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <style>
@@ -66,7 +66,7 @@
 
 <body>
 
-  <h1>Cardio_IoT Académico</h1>
+  <h1>Cardio_IoT </h1>
   <h3>Modelo del Dr. Edgar Armando Urrego Ph.D.</h3>
 
   <!-- <div id="loading">
